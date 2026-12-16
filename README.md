@@ -1,9 +1,8 @@
 # Lab 01: Hosting a Static Website on Azure Blob Storage
 
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Difficulty](https://img.shields.io/badge/Difficulty-Beginner-brightgreen?style=for-the-badge)
 ![Time](https://img.shields.io/badge/Time-~30_min-blue?style=for-the-badge)
-![Cost](https://img.shields.io/badge/Cost-Free_Tier-success?style=for-the-badge)
+
 
 > Deploying a public website on Azure **without building or managing a server**, using Azure Blob Storage's static website feature.
 
