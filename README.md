@@ -7,8 +7,6 @@
 
 > Deploying a public website on Azure **without building or managing a server**, using Azure Blob Storage's static website feature.
 
-**Completed by:** Jassiel Alvarez  
-**Lab guide by:** Jhante Charles
 
 ---
 
