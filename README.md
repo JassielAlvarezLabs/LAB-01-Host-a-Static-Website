@@ -1,4 +1,4 @@
-# ☁️ Lab 01: Hosting a Static Website on Azure Blob Storage
+# Lab 01: Hosting a Static Website on Azure Blob Storage
 
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Difficulty](https://img.shields.io/badge/Difficulty-Beginner-brightgreen?style=for-the-badge)
@@ -12,24 +12,24 @@
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
-1. [Objective](#-1-objective)
-2. [Architecture](#%EF%B8%8F-2-architecture)
-3. [Skills Demonstrated](#-3-skills-demonstrated)
-4. [Prerequisites](#-4-prerequisites)
-5. [Naming Convention](#%EF%B8%8F-5-naming-convention)
-6. [Step-by-Step Deployment](#-6-step-by-step-deployment)
-7. [Validation](#-7-validation)
-8. [Security Considerations](#-8-security-considerations)
-9. [Troubleshooting](#-9-troubleshooting)
-10. [Clean Up](#-10-clean-up)
-11. [Bonus: Deploy with Azure CLI](#-11-bonus-deploy-with-azure-cli)
-12. [Key Takeaways](#-12-key-takeaways)
+1. [Objective](#1-objective)
+2. [Architecture](#2-architecture)
+3. [Skills Demonstrated](#3-skills-demonstrated)
+4. [Prerequisites](#4-prerequisites)
+5. [Naming Convention](#5-naming-convention)
+6. [Step-by-Step Deployment](#6-step-by-step-deployment)
+7. [Validation](#7-validation)
+8. [Security Considerations](#8-security-considerations)
+9. [Troubleshooting](#9-troubleshooting)
+10. [Clean Up](#10-clean-up)
+11. [Bonus: Deploy with Azure CLI](#11-bonus-deploy-with-azure-cli)
+12. [Key Takeaways](#12-key-takeaways)
 
 ---
 
-## 🎯 1. Objective
+## 1. Objective
 
 Deploy a public-facing website using **Azure Blob Storage static website hosting**.
 
@@ -41,19 +41,19 @@ This lab introduces:
 
 ---
 
-## 🏗️ 2. Architecture
+## 2. Architecture
 
 ```mermaid
 flowchart LR
-    visitor["👤 Website Visitor<br/>(Any Web Browser)"]
-    admin["🧑‍💻 Admin (Me)<br/>Azure Portal"]
+    visitor["Website Visitor<br/>(Any Web Browser)"]
+    admin["Admin (Me)<br/>Azure Portal"]
 
-    subgraph azure["☁️ Azure Subscription"]
-        subgraph rg["📦 Resource Group: rg-lab01-jassiel  |  East US"]
-            subgraph sa["🗄️ Storage Account: stlab01jassiel  |  Standard / LRS"]
-                endpoint["🌐 Static Website Endpoint<br/>https://stlab01jassiel.z13.web.core.windows.net"]
-                web["📁 $web Container<br/>(created automatically)"]
-                files["📄 index.html<br/>📄 404.html"]
+    subgraph azure["Azure Subscription"]
+        subgraph rg["Resource Group: rg-lab01-jassiel  |  East US"]
+            subgraph sa["Storage Account: stlab01jassiel  |  Standard / LRS"]
+                endpoint["Static Website Endpoint<br/>https://stlab01jassiel.z13.web.core.windows.net"]
+                web["$web Container<br/>(created automatically)"]
+                files["index.html<br/>404.html"]
             end
         end
     end
@@ -82,7 +82,7 @@ flowchart LR
 
 ---
 
-## 🧠 3. Skills Demonstrated
+## 3. Skills Demonstrated
 
 - Creating and organizing Azure resources with **Resource Groups**
 - Provisioning an **Azure Storage Account** and choosing performance and redundancy options
@@ -94,7 +94,7 @@ flowchart LR
 
 ---
 
-## ✅ 4. Prerequisites
+## 4. Prerequisites
 
 - [ ] An active **Azure subscription** (Free Tier works)
 - [ ] Access to the **Azure Portal**: <https://portal.azure.com>
@@ -102,7 +102,7 @@ flowchart LR
 
 ---
 
-## 🏷️ 5. Naming Convention
+## 5. Naming Convention
 
 Using the same names every time makes the lab easy to repeat and easy to clean up.
 
@@ -112,13 +112,13 @@ Using the same names every time makes the lab easy to repeat and easy to clean u
 | Location | — | `East US` |
 | Storage Account | `stlab01[yourname]` | `stlab01jassiel` |
 
-> ⚠️ **Storage account names** must be **globally unique** across all of Azure, **3–24 characters**, and use **only lowercase letters and numbers**.
+> **Storage account names** must be **globally unique** across all of Azure, **3–24 characters**, and use **only lowercase letters and numbers**.
 
 ---
 
-## 🛠️ 6. Step-by-Step Deployment
+## 6. Step-by-Step Deployment
 
-### 🟢 Phase 1: Create the Resource Group
+### Phase 1: Create the Resource Group
 
 1. Sign in to the **Azure Portal**: <https://portal.azure.com>.
 2. In the top search bar, search for **Resource groups**.
@@ -129,11 +129,11 @@ Using the same names every time makes the lab easy to repeat and easy to clean u
    - **Region:** `(US) East US`
 5. Click **Review + create**, then **Create**.
 
-<!-- 📸 Screenshot: ![Resource group created](screenshots/01-resource-group.png) -->
+<!-- Screenshot: ![Resource group created](screenshots/01-resource-group.png) -->
 
 ---
 
-### 🔵 Phase 2: Create the Storage Account
+### Phase 2: Create the Storage Account
 
 1. Search for **Storage accounts**.
 2. Click **+ Create**.
@@ -146,11 +146,11 @@ Using the same names every time makes the lab easy to repeat and easy to clean u
 4. Click **Review + create**, wait for validation to pass, then click **Create**.
 5. When deployment finishes (about 30 seconds), click **Go to resource**.
 
-<!-- 📸 Screenshot: ![Storage account settings](screenshots/02-storage-account.png) -->
+<!-- Screenshot: ![Storage account settings](screenshots/02-storage-account.png) -->
 
 ---
 
-### 🟣 Phase 3: Enable Static Website Hosting
+### Phase 3: Enable Static Website Hosting
 
 1. In the Storage Account's left menu, under **Data management**, click **Static website**.
 2. Switch **Static website** to **Enabled**.
@@ -160,11 +160,11 @@ Using the same names every time makes the lab easy to repeat and easy to clean u
 6. Copy the **Primary endpoint** URL that appears. This is the website's public address.
    - Example: `https://stlab01jassiel.z13.web.core.windows.net/`
 
-<!-- 📸 Screenshot: ![Static website enabled](screenshots/03-static-website.png) -->
+<!-- Screenshot: ![Static website enabled](screenshots/03-static-website.png) -->
 
 ---
 
-### 🟡 Phase 4: Create the Website Files
+### Phase 4: Create the Website Files
 
 Create a file named **`index.html`**:
 
@@ -201,7 +201,7 @@ Create a file named **`index.html`**:
 
 ---
 
-### 🟠 Phase 5: Upload the Content
+### Phase 5: Upload the Content
 
 1. In the Storage Account's left menu, under **Data storage**, click **Containers**.
 2. Open the **`$web`** container (Azure created it automatically in Phase 3).
@@ -209,22 +209,22 @@ Create a file named **`index.html`**:
 4. Select **`index.html`** (and **`404.html`** if you made it).
 5. Click **Upload**.
 
-<!-- 📸 Screenshot: ![Files in $web container](screenshots/04-upload.png) -->
+<!-- Screenshot: ![Files in $web container](screenshots/04-upload.png) -->
 
 ---
 
-## 🔍 7. Validation
+## 7. Validation
 
 1. Open a new browser tab.
 2. Paste the **Primary endpoint** URL from Phase 3 and press **Enter**.
-3. ✅ **Expected result:** the page shows **"Hello from the Cloud!"**
-4. ✅ **Test the error page:** add `/doesnotexist` to the end of the URL. You should see the custom **404** page.
+3. **Expected result:** the page shows **"Hello from the Cloud!"**
+4. **Test the error page:** add `/doesnotexist` to the end of the URL. You should see the custom **404** page.
 
-<!-- 📸 Screenshot: ![Live website](screenshots/05-live-site.png) -->
+<!-- Screenshot: ![Live website](screenshots/05-live-site.png) -->
 
 ---
 
-## 🔐 8. Security Considerations
+## 8. Security Considerations
 
 Even a simple static site is a **public-facing** resource, so it's worth knowing what is exposed and how it's protected.
 
@@ -240,7 +240,7 @@ Even a simple static site is a **public-facing** resource, so it's worth knowing
 
 ---
 
-## 🧯 9. Troubleshooting
+## 9. Troubleshooting
 
 | Issue | Likely cause | Fix |
 |---|---|---|
@@ -251,7 +251,7 @@ Even a simple static site is a **public-facing** resource, so it's worth knowing
 
 ---
 
-## 🧹 10. Clean Up
+## 10. Clean Up
 
 Deleting the Resource Group deletes **everything** created in this lab and stops any charges.
 
@@ -263,7 +263,7 @@ Deleting the Resource Group deletes **everything** created in this lab and stops
 
 ---
 
-## ⚡ 11. Bonus: Deploy with Azure CLI
+## 11. Bonus: Deploy with Azure CLI
 
 The same lab in a few commands, useful for repeating the deployment quickly. Run these in **Azure Cloud Shell** (the `>_` icon in the portal) or a terminal where the **Azure CLI** is installed and you are signed in with `az login`.
 
@@ -289,11 +289,11 @@ az storage account show --name stlab01jassiel --resource-group rg-lab01-jassiel 
 az group delete --name rg-lab01-jassiel --yes
 ```
 
-> 💡 `'$web'` is in **single quotes** so the shell doesn't treat `$web` as a variable.
+> `'$web'` is in **single quotes** so the shell doesn't treat `$web` as a variable.
 
 ---
 
-## 💡 12. Key Takeaways
+## 12. Key Takeaways
 
 - **Static websites don't need servers.** Blob Storage can host HTML, CSS, JavaScript, and images directly, with Azure handling availability and scaling.
 - **Resource Groups make cleanup easy.** One delete removes every resource from the lab.
@@ -303,7 +303,7 @@ az group delete --name rg-lab01-jassiel --yes
 
 ---
 
-## 📂 Suggested Repository Structure
+## Suggested Repository Structure
 
 ```
 lab01-azure-static-website/
@@ -319,4 +319,4 @@ lab01-azure-static-website/
     └── 05-live-site.png
 ```
 
-> 📸 To show screenshots, save them in the `screenshots/` folder and remove the `<!-- -->` around each screenshot line in this README.
+> To show screenshots, save them in the `screenshots/` folder and remove the `<!-- -->` around each screenshot line in this README.
