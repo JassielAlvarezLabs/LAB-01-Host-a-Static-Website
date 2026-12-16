@@ -299,6 +299,3 @@ az group delete --name rg-lab01-jassiel --yes
 - **Public means public.** Anything in `$web` is visible to the internet, so treat it as a public folder.
 - **Next steps:** add a custom domain with Azure Front Door, automate deployments with GitHub Actions, or rebuild this lab with Bicep/Terraform (Infrastructure as Code).
 
-```
-
-> To show screenshots, save them in the `screenshots/` folder and remove the `<!-- -->` around each screenshot line in this README.
