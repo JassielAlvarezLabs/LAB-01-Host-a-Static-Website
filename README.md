@@ -5,7 +5,11 @@
 
 > Deploying a public website on Azure **without building or managing a server**, using Azure Blob Storage's static website feature.
 
+## Video Walkthrough
 
+[![Watch the Lab 01 video walkthrough](https://cdn.loom.com/sessions/thumbnails/d896c5b271354b079b0055cea890e787-with-play.gif)](https://www.loom.com/share/d896c5b271354b079b0055cea890e787)
+
+*Click the image to watch the full walkthrough on Loom.*
 ---
 
 ## Table of Contents
