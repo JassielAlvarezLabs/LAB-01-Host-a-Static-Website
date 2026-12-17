@@ -42,27 +42,7 @@ This lab introduces:
 
 ## 2. Architecture
 
-```mermaid
-flowchart LR
-    visitor["Website Visitor<br/>(Any Web Browser)"]
-    admin["Admin (Me)<br/>Azure Portal"]
-
-    subgraph azure["Azure Subscription"]
-        subgraph rg["Resource Group: rg-lab01-jassiel  |  East US"]
-            subgraph sa["Storage Account: stlab01jassiel  |  Standard / LRS"]
-                endpoint["Static Website Endpoint<br/>https://stlab01jassiel.z13.web.core.windows.net"]
-                web["$web Container<br/>(created automatically)"]
-                files["index.html<br/>404.html"]
-            end
-        end
-    end
-
-    visitor -- "1. HTTPS request" --> endpoint
-    endpoint -- "2. Reads site files" --> web
-    web --- files
-    endpoint -- "3. Returns web page" --> visitor
-    admin -- "Uploads site files" --> web
-```
+![Lab 01 architecture](architecture.png)
 
 ### How it works
 
