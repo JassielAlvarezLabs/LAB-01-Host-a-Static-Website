@@ -7,7 +7,9 @@
 
 ## Video Walkthrough
 
-[![Watch the Lab 01 video walkthrough](https://cdn.loom.com/sessions/thumbnails/d896c5b271354b079b0055cea890e787-with-play.gif)](https://www.loom.com/share/d896c5b271354b079b0055cea890e787)
+## Video Walkthrough
+
+[![Watch on Loom](https://img.shields.io/badge/Watch_the_walkthrough-Loom-625DF5?style=for-the-badge&logo=loom&logoColor=white)](https://www.loom.com/share/d896c5b271354b079b0055cea890e787)
 
 ---
 
