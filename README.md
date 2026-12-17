@@ -7,7 +7,7 @@
 
 ## Video Walkthrough
 
-[![Watch on Loom](https://img.shields.io/badge/Watch_the_walkthrough-Loom-625DF5?style=for-the-badge&logo=loom&logoColor=white)](https://www.loom.com/share/d896c5b271354b079b0055cea890e787)
+[![Watch on Loom](https://img.shields.io/badge/Watch_the_walkthrough-Loom-625DF5?style=for-the-badge&logo=loom&logoColor=white)](https://www.loom.com/share/d896c5b271354b079b0055cea890e787) <-- Click Here!
 
 ---
 
