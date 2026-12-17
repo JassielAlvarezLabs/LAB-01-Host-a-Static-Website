@@ -166,18 +166,47 @@ Create a file named **`index.html`**:
 
 ```html
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First Cloud Site</title>
-    <style>
-        body { font-family: sans-serif; text-align: center; margin-top: 50px; background-color: #f0f0f0; }
-        h1 { color: #0078d4; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello World</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      color: #1f2937;
+      background: linear-gradient(135deg, #dbeafe, #eef2ff);
+    }
+
+    main {
+      text-align: center;
+      padding: 2rem;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2.5rem, 8vw, 5rem);
+    }
+
+    p {
+      margin: 0;
+      font-size: 1.1rem;
+    }
+  </style>
 </head>
 <body>
-    <h1>Hello from the Cloud!</h1>
-    <p>This site is hosted on Azure Blob Storage.</p>
-    <p>Deployed by: Jassiel Alvarez</p>
+  <main>
+    <h1>Hello World!</h1>
+    <p>Deployed by Jassiel Alvarez</p>
+  </main>
 </body>
 </html>
 ```
